@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation';
 import { API_URL, toApiUrl } from '@/lib/api';
 import type { Blog, ListResponse, Project } from '@/lib/types';
 
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const CACHE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
 const PREFETCH_RECORD_KEY = 'portfolio-prefetch-record';
 const CORE_ROUTES = ['/', '/about', '/projects', '/blogs', '/comments', '/contact'];
@@ -116,10 +116,27 @@ function prefetchRoutes(router: ReturnType<typeof useRouter>, routes: string[]):
   }
 }
 
-export function OfflineCacheManager() {
+export function OfflineCacheManager({ publishedVersion = null }: { publishedVersion?: string | null }) {
   const router = useRouter();
 
   useEffect(() => {
+    if (publishedVersion) {
+      void (async () => {
+        const registrations = 'serviceWorker' in navigator ? await navigator.serviceWorker.getRegistrations() : [];
+        await Promise.all(registrations.filter((r) => r.scope === `${window.location.origin}/`).map((r) => r.unregister()));
+        const names = 'caches' in window ? await caches.keys() : [];
+        const oldCaches = names.filter((name) => name.startsWith('portfolio-'));
+        await Promise.all(oldCaches.map((name) => caches.delete(name)));
+        const marker = `portfolio-static-${publishedVersion}`;
+        if ((registrations.length || oldCaches.length) && !sessionStorage.getItem(marker)) {
+          sessionStorage.setItem(marker, '1');
+          window.location.reload();
+        }
+      })().catch(() => {
+        // Browser storage may be unavailable in private mode.
+      });
+      return;
+    }
     if (typeof window === 'undefined' || !('serviceWorker' in navigator)) return;
     if (window.location.pathname.startsWith('/admin')) return;
 
@@ -198,7 +215,7 @@ export function OfflineCacheManager() {
     return () => {
       cancelled = true;
     };
-  }, [router]);
+  }, [router, publishedVersion]);
 
   return null;
 }

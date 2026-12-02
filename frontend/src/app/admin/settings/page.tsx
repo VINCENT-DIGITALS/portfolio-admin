@@ -101,7 +101,7 @@ export default function AdminSettingsPage() {
 
       {savedAt && (
         <div className="mb-4 rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-800 dark:border-emerald-900/40 dark:bg-emerald-950/40 dark:text-emerald-200">
-          Saved at {savedAt}. Public site refreshes within ~15 seconds.
+          Saved at {savedAt}. Use Publish site on the dashboard to update the public site.
         </div>
       )}
       {error && (

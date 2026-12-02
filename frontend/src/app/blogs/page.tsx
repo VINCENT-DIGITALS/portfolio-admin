@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { PublicLayout } from '@/components/PublicLayout';
 import { BlogCard } from '@/components/BlogCard';
 import { EmptyState } from '@/components/Loading';
-import { ssrFetch } from '@/lib/api';
+import { ssrFetch } from '@/lib/ssr-api';
 import type { Blog } from '@/lib/types';
 
 export const revalidate = 15;

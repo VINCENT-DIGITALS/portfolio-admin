@@ -75,16 +75,31 @@ class SupabaseStorageService
         return "{$this->url}/storage/v1/object/public/{$this->bucket}/{$path}";
     }
 
+    /** Read an existing object with the service role, including objects whose public URL fails. */
+    public function download(string $path): array
+    {
+        $path = ltrim($path, '/');
+        if ($path === '' || str_contains($path, '..')) {
+            throw new RuntimeException('Invalid storage path.');
+        }
+
+        $response = $this->http->get("/storage/v1/object/{$this->bucket}/{$path}");
+        return [
+            'body' => (string) $response->getBody(),
+            'type' => $response->getHeaderLine('Content-Type'),
+        ];
+    }
+
     /**
      * Extract the storage path from a public URL we previously generated.
      */
     public function pathFromUrl(string $url): ?string
     {
         $needle = "/storage/v1/object/public/{$this->bucket}/";
-        $idx = strpos($url, $needle);
-        if ($idx === false) {
+        $urlPath = parse_url($url, PHP_URL_PATH);
+        if (!is_string($urlPath) || !str_starts_with($urlPath, $needle)) {
             return null;
         }
-        return substr($url, $idx + strlen($needle));
+        return substr($urlPath, strlen($needle));
     }
 }

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { PublicLayout } from '@/components/PublicLayout';
 import { ProjectCard } from '@/components/ProjectCard';
-import { ssrFetch } from '@/lib/api';
+import { ssrFetch } from '@/lib/ssr-api';
 import type { Profile, Project, Skill, Experience } from '@/lib/types';
 import { dateRange } from '@/lib/utils';
 

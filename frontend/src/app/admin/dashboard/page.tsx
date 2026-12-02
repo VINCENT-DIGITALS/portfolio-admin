@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { apiClient } from '@/lib/api';
 import type { DashboardData } from '@/lib/types';
-import { PageLoading, ErrorState } from '@/components/Loading';
+import { PageLoading, ErrorState, Spinner } from '@/components/Loading';
 import { PageHeader } from '@/components/admin/Breadcrumbs';
 import { formatDate } from '@/lib/utils';
 
@@ -11,6 +11,22 @@ export default function DashboardPage() {
   const [data, setData] = useState<DashboardData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
+  const [publishing, setPublishing] = useState(false);
+  const [publishMessage, setPublishMessage] = useState<string | null>(null);
+  const [publishError, setPublishError] = useState(false);
+
+  async function publish() {
+    setPublishing(true); setPublishMessage(null); setPublishError(false);
+    try {
+      const result = await apiClient.post<{ message: string }>('/api/admin/publish');
+      setPublishMessage(result.message);
+    } catch (error) {
+      setPublishError(true);
+      setPublishMessage(error instanceof Error ? error.message : 'Publish request failed.');
+    } finally {
+      setPublishing(false);
+    }
+  }
 
   const load = () => {
     setLoading(true); setError(null);
@@ -39,7 +55,11 @@ export default function DashboardPage() {
         breadcrumbs={[{ label: 'Admin', href: '/admin/dashboard' }, { label: 'Dashboard' }]}
         title="Dashboard"
         subtitle="Activity across projects, blogs, comments, and messages."
+        actions={<button type="button" className="btn-primary" onClick={publish} disabled={publishing}>{publishing && <Spinner />}{publishing ? 'Starting publish…' : 'Publish site'}</button>}
       />
+
+      <p className="mb-4 text-sm muted-2">Publish creates a new site snapshot and copies its images into the deployment. Edits remain in admin until the deployment succeeds.</p>
+      {publishMessage && <div role="status" className={`mb-4 rounded-lg border px-3 py-2 text-sm ${publishError ? 'border-red-200 bg-red-50 text-red-800 dark:border-red-900 dark:bg-red-950 dark:text-red-200' : 'border-emerald-200 bg-emerald-50 text-emerald-800 dark:border-emerald-900 dark:bg-emerald-950 dark:text-emerald-200'}`}>{publishMessage}</div>}
 
       <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
         {cards.map((c) => (

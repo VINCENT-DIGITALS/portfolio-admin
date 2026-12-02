@@ -44,10 +44,13 @@ src/
 
 `src/lib/api.ts` exposes:
 - `apiClient.{get,post,put,patch,delete}` — for client-side calls (auto-handles CSRF + credentials).
-- `ssrFetch(path, revalidate)` — for ISR-cached server reads in public pages.
+- `src/lib/ssr-api.ts` provides `ssrFetch` for published snapshot reads and local live API reads.
 
 ## Deploy to Vercel
 
 - Import `frontend/` as the project root.
-- Env vars: `NEXT_PUBLIC_API_URL`, `NEXT_PUBLIC_APP_URL`.
-- The provided `vercel.json` keeps build/install defaults.
+- Env vars: `NEXT_PUBLIC_API_URL`, `NEXT_PUBLIC_APP_URL`, and `PUBLISH_EXPORT_TOKEN`.
+- Use the same long random `PUBLISH_EXPORT_TOKEN` in the backend and Vercel. Keep it server-side; do not prefix it with `NEXT_PUBLIC_`.
+- Create a Vercel Deploy Hook for the production branch, then set its URL as `PUBLISH_DEPLOY_HOOK_URL` on the backend. Set both backend variables in Render and redeploy the backend before using Publish site.
+- Publish site checks every referenced image before requesting a deployment. The Vercel build calls the protected export endpoint, downloads each image (including private Supabase objects through the backend), and embeds the snapshot and images in that deployment. A missing image fails the build, preserving the previous deployment. Edits appear after the next successful Publish site deployment.
+- Until the publish token and deploy hook are configured, the first Vercel build uses the checked-in content snapshot and downloads its public Supabase images. Once configured, builds use fresh backend content and authenticated Storage reads.

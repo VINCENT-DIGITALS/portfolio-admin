@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { PublicLayout } from '@/components/PublicLayout';
-import { ssrFetch } from '@/lib/api';
+import { ssrFetch } from '@/lib/ssr-api';
 import type { Profile, Experience, Education, Certificate, Skill } from '@/lib/types';
 import { dateRange } from '@/lib/utils';
 

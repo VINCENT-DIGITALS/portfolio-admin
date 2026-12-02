@@ -2,6 +2,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import { OfflineCacheManager } from '@/components/OfflineCacheManager';
+import { publishedAt } from '@/lib/published';
 
 export const metadata: Metadata = {
   title: { default: 'My Portfolio', template: '%s — My Portfolio' },
@@ -14,7 +15,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" suppressHydrationWarning>
       <body>
         <ThemeProvider>
-          <OfflineCacheManager />
+          <OfflineCacheManager publishedVersion={publishedAt} />
           {children}
         </ThemeProvider>
       </body>

@@ -1,5 +1,3 @@
-import { getSnapshot } from './snapshot';
-
 export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:8000';
 const AUTH_TOKEN_KEY = 'portfolio_admin_token';
 export const AUTH_EXPIRED_EVENT = 'portfolio-admin-auth-expired';
@@ -126,22 +124,3 @@ export const apiClient = {
   patch: <T>(path: string, body?: unknown, opts?: RequestOptions) => api<T>(path, { ...opts, method: 'PATCH', body }),
   delete: <T>(path: string, opts?: RequestOptions) => api<T>(path, { ...opts, method: 'DELETE' }),
 };
-
-/**
- * SSR-friendly fetcher: ISR cache by default.
- *
- * Serverless fallback: if the live backend is unreachable or errors, fall back
- * to the baked snapshot (real DB data captured at build time) so the public
- * portfolio still renders actual content instead of empty placeholders.
- * Returns null only when there is no snapshot entry for the path either.
- */
-export async function ssrFetch<T>(path: string, revalidate = 60): Promise<T | null> {
-  const url = toApiUrl(path);
-  try {
-    const res = await fetch(url, { next: { revalidate }, headers: { Accept: 'application/json' } });
-    if (!res.ok) return getSnapshot<T>(path);
-    return (await res.json()) as T;
-  } catch {
-    return getSnapshot<T>(path);
-  }
-}

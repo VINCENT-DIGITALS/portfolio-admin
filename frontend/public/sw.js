@@ -1,4 +1,4 @@
-const CACHE_VERSION = new URL(self.location.href).searchParams.get('v') || 'v1';
+const CACHE_VERSION = 'v2';
 const API_ORIGIN = new URLSearchParams(self.location.search).get('apiOrigin') || self.location.origin;
 const CACHE_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 
@@ -37,7 +37,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (isPageRequest(request, url)) {
-    event.respondWith(serveFromTimedCache(request, PAGE_CACHE));
+    event.respondWith(serveNetworkFirst(request, PAGE_CACHE));
     return;
   }
 
@@ -100,6 +100,16 @@ async function serveFromTimedCache(request, cacheName) {
     return cached.response;
   }
 
+  try {
+    return await fetchAndStore(request, cacheName);
+  } catch (error) {
+    const fallback = await matchStale(request, cacheName);
+    if (fallback) return fallback;
+    throw error;
+  }
+}
+
+async function serveNetworkFirst(request, cacheName) {
   try {
     return await fetchAndStore(request, cacheName);
   } catch (error) {

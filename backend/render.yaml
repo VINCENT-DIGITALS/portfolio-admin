@@ -41,3 +41,7 @@ services:
         sync: false
       - key: SUPABASE_STORAGE_BUCKET
         value: portfolio
+      - key: PUBLISH_EXPORT_TOKEN
+        sync: false
+      - key: PUBLISH_DEPLOY_HOOK_URL
+        sync: false

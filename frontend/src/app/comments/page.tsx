@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { PublicLayout } from '@/components/PublicLayout';
 import { CommentForm } from '@/components/CommentForm';
-import { ssrFetch } from '@/lib/api';
+import { ssrFetch } from '@/lib/ssr-api';
 import type { Comment } from '@/lib/types';
 import { formatDate } from '@/lib/utils';
 

@@ -5,3 +5,5 @@ out
 .vercel
 *.log
 .DS_Store
+src/generated/published.generated.json
+public/published-media/

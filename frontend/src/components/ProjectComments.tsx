@@ -6,12 +6,13 @@ import type { Comment } from '@/lib/types';
 import { formatDate } from '@/lib/utils';
 import { CommentForm } from '@/components/CommentForm';
 
-export function ProjectComments({ projectId }: { projectId: number }) {
-  const [comments, setComments] = useState<Comment[]>([]);
-  const [loading, setLoading] = useState(true);
+export function ProjectComments({ projectId, publishedComments = null }: { projectId: number; publishedComments?: Comment[] | null }) {
+  const [comments, setComments] = useState<Comment[]>(publishedComments ?? []);
+  const [loading, setLoading] = useState(publishedComments === null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
+    if (publishedComments !== null) return;
     let mounted = true;
 
     setLoading(true);
@@ -31,7 +32,7 @@ export function ProjectComments({ projectId }: { projectId: number }) {
     return () => {
       mounted = false;
     };
-  }, [projectId]);
+  }, [projectId, publishedComments]);
 
   return (
     <section className="mt-14">

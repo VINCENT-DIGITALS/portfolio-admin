@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { PublicLayout } from '@/components/PublicLayout';
 import { ContactForm } from './ContactForm';
-import { ssrFetch } from '@/lib/api';
+import { ssrFetch } from '@/lib/ssr-api';
 import type { Profile } from '@/lib/types';
 
 export const revalidate = 15;

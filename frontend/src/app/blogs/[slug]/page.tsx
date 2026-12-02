@@ -2,12 +2,17 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { PublicLayout } from '@/components/PublicLayout';
-import { ssrFetch } from '@/lib/api';
+import { ssrFetch } from '@/lib/ssr-api';
 import type { Blog } from '@/lib/types';
 import { formatDate } from '@/lib/utils';
 
 export const revalidate = 15;
 interface Props { params: { slug: string } }
+
+export async function generateStaticParams() {
+  const res = await ssrFetch<{ data: Blog[] }>('/api/blogs');
+  return (res?.data ?? []).map((blog) => ({ slug: blog.slug }));
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const res = await ssrFetch<{ data: Blog }>(`/api/blogs/${params.slug}`);

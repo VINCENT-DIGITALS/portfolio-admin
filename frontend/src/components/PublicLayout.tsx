@@ -1,7 +1,7 @@
 import { Header } from './Header';
 import { Footer } from './Footer';
 import { MaintenancePage } from './MaintenancePage';
-import { ssrFetch } from '@/lib/api';
+import { ssrFetch } from '@/lib/ssr-api';
 import { DEFAULT_PUBLIC_SETTINGS, type PublicSiteSettings } from '@/lib/types';
 
 async function getSettings(): Promise<PublicSiteSettings> {

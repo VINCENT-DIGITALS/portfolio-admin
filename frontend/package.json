@@ -4,11 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/build-published.mjs && next build",
     "start": "next start",
     "lint": "next lint",
     "snapshot": "node scripts/generate-snapshot.mjs",
-    "build:fresh": "node scripts/generate-snapshot.mjs && next build"
+    "build:fresh": "node scripts/generate-snapshot.mjs && npm run build"
   },
   "dependencies": {
     "next": "14.2.5",

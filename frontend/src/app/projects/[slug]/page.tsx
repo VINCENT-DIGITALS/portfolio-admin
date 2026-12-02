@@ -3,8 +3,9 @@ import { notFound } from 'next/navigation';
 import { PublicLayout } from '@/components/PublicLayout';
 import { ProjectShowcase } from '@/components/ProjectShowcase';
 import { ProjectComments } from '@/components/ProjectComments';
-import { ssrFetch } from '@/lib/api';
-import type { Project } from '@/lib/types';
+import { ssrFetch } from '@/lib/ssr-api';
+import type { Project, Comment } from '@/lib/types';
+import { hasPublishedSnapshot } from '@/lib/published';
 import { dateRange } from '@/lib/utils';
 
 export const revalidate = 15;
@@ -27,6 +28,9 @@ export default async function ProjectDetail({ params }: Props) {
   const res = await ssrFetch<{ data: Project }>(`/api/projects/${params.slug}`);
   const project = res?.data;
   if (!project) notFound();
+  const comments = hasPublishedSnapshot
+    ? (await ssrFetch<{ data: Comment[] }>(`/api/comments?project_id=${project.id}`))?.data ?? []
+    : null;
 
   return (
     <PublicLayout>
@@ -97,7 +101,7 @@ export default async function ProjectDetail({ params }: Props) {
         )}
 
         <div className="container-narrow">
-          <ProjectComments projectId={project.id} />
+          <ProjectComments projectId={project.id} publishedComments={comments} />
         </div>
       </article>
     </PublicLayout>
