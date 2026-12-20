@@ -25,7 +25,7 @@
         "id": 1,
         "full_name": "John Vincent T. Macayanan",
         "title": "Senior App Developer",
-        "bio": "App Developer based in Quezon City, focused on building production-grade mobile applications and the backend services that power them. I work primarily with Flutter, PHP, and Laravel, and currently ship a multi-app suite for the B1T1 Takeaway Coffee ecosystem — covering franchisee, barista, customer, rider, and internal operations — at Myracle Innovation Inc., where I was promoted to Senior App Developer in January 2026.\n\nCum Laude graduate in Information Technology from Central Luzon State University. I care about clean architecture, thoughtful UX, and shipping software that people actually use. Open to collaborating on impactful product work, especially anything that blends great mobile experiences with well-designed backend systems.",
+        "bio": "Mobile and full-stack application developer based in Quezon City, building and maintaining production applications with Flutter, PHP, Laravel, and Google Cloud Platform. At Myracle Innovation Inc., I contribute across a connected product suite that includes B1T1 Rewards, Franchisee, Barista, Rider, World, RTD, and Vending, alongside applications for Wonder Society, JM Pocket, MyHim, and LogBook. My work spans cross-platform mobile development, backend APIs, third-party integrations, and application maintenance.\n\nSenior App Developer and Cum Laude Information Technology graduate of Central Luzon State University. I focus on clean architecture, practical product experiences, and reliable software that supports real operations.",
         "location": "Kamuning, Quezon City, Philippines",
         "email": "mac.jvincent@gmail.com",
         "phone": "+63 949 791 8144",
@@ -224,8 +224,8 @@
           "id": 60,
           "title": "B1T1 Franchisee",
           "slug": "b1t1-franchisee",
-          "short_description": "Franchisee management application with operational monitoring, product ordering, and backend API integration.",
-          "full_description": "Developed and maintained a franchisee management application with operational monitoring, product ordering, and backend API integration using Flutter, PHP, and GCP. Built for the B1T1 Takeaway Coffee client.",
+          "short_description": "Franchise operations app for operational monitoring and product ordering.",
+          "full_description": "Developed and maintained the B1T1 Franchisee mobile application, supporting franchise operations with monitoring, product ordering, and REST API integration using Flutter, PHP, and Google Cloud Platform.",
           "category": "Mobile App",
           "status": "ongoing",
           "role": "App Developer",
@@ -242,7 +242,7 @@
             "GCP",
             "RESTful API"
           ],
-          "is_featured": false,
+          "is_featured": true,
           "is_published": true,
           "sort_order": 0,
           "created_at": "2026-05-27T03:53:39.000000Z",
@@ -252,8 +252,8 @@
           "id": 61,
           "title": "B1T1 Barista",
           "slug": "b1t1-barista",
-          "short_description": "Barista operations app with reporting, monitoring, inventory ordering, and real-time backend integration.",
-          "full_description": "Built and maintained a barista operations app featuring reporting, monitoring, inventory ordering, and real-time backend integration. Part of the B1T1 Takeaway Coffee ecosystem.",
+          "short_description": "Store operations app for reporting, monitoring, and inventory ordering.",
+          "full_description": "Built and maintained the B1T1 Barista mobile application with store reporting, operational monitoring, inventory ordering, and backend integration as part of the B1T1 application ecosystem.",
           "category": "Mobile App",
           "status": "ongoing",
           "role": "App Developer",
@@ -277,10 +277,10 @@
         },
         {
           "id": 62,
-          "title": "B1T1 Takeaway Coffee — Customer App",
-          "slug": "b1t1-takeaway-coffee-customer-app",
-          "short_description": "Consumer application for product ordering, membership tracking, and customer engagement.",
-          "full_description": "Contributed to the development and maintenance of a consumer application for product ordering, membership tracking, and customer engagement features.",
+          "title": "B1T1 Rewards",
+          "slug": "b1t1-rewards",
+          "short_description": "Customer app for product ordering, membership, and rewards.",
+          "full_description": "Contributed to the development and maintenance of B1T1 Rewards, a customer application for product ordering, membership tracking, and rewards.",
           "category": "Mobile App",
           "status": "ongoing",
           "role": "App Developer",
@@ -333,8 +333,8 @@
           "id": 64,
           "title": "B1T1 World",
           "slug": "b1t1-world",
-          "short_description": "Internal employee communication and coordination platform with task tracking and franchise collaboration.",
-          "full_description": "Built an internal employee communication and coordination platform with task tracking and franchise collaboration features.",
+          "short_description": "Employee communication and coordination app with task tracking and franchise collaboration.",
+          "full_description": "Built B1T1 World, an internal employee communication and coordination application with task tracking and franchise collaboration features.",
           "category": "Mobile App",
           "status": "ongoing",
           "role": "App Developer",
@@ -404,7 +404,7 @@
             "PHP",
             "GCP"
           ],
-          "is_featured": true,
+          "is_featured": false,
           "is_published": true,
           "sort_order": 6,
           "created_at": "2026-05-27T03:53:40.000000Z",
@@ -414,8 +414,8 @@
           "id": 67,
           "title": "Wonder Society",
           "slug": "wonder-society",
-          "short_description": "Membership platform with ordering, schedule booking, CCTV monitoring, and family progress tracking.",
-          "full_description": "Developing a membership platform with ordering, schedule booking, CCTV monitoring, and family progress tracking features, including full backend API development from scratch.",
+          "short_description": "Family membership platform for events, rewards, and progress tracking.",
+          "full_description": "Developing Wonder Society, a family membership platform with ordering, event and schedule booking, rewards, CCTV monitoring, and family progress tracking. Also building its backend APIs with PHP and Laravel.",
           "category": "Web & Mobile",
           "status": "in-progress",
           "role": "Full-stack",
@@ -441,8 +441,8 @@
           "id": 68,
           "title": "Logbook",
           "slug": "logbook",
-          "short_description": "Digital construction and work-progress logging application.",
-          "full_description": "Built a digital construction and work progress logging application to streamline traditional reporting and monitoring workflows.",
+          "short_description": "Construction progress and work reporting application.",
+          "full_description": "Built a digital construction progress and work logging application to support project reporting and monitoring workflows.",
           "category": "Mobile App",
           "status": "ongoing",
           "role": "App Developer",
@@ -571,17 +571,100 @@
           "sort_order": 12,
           "created_at": "2026-05-27T03:53:42.000000Z",
           "updated_at": "2026-05-28T12:03:15.000000Z"
+        },
+        {
+          "id": 73,
+          "title": "B1T1 Vending",
+          "slug": "b1t1-vending",
+          "short_description": "Mobile application integrating with vending machine hardware.",
+          "full_description": "Contributed to B1T1 Vending, a mobile application involving vending machine hardware integration, using Flutter and backend services.",
+          "category": "Mobile App",
+          "status": "ongoing",
+          "role": "App Developer",
+          "start_date": null,
+          "end_date": null,
+          "github_url": null,
+          "live_demo_url": null,
+          "app_icon_url": null,
+          "featured_image_url": null,
+          "tech_stack": [
+            "Flutter",
+            "Dart",
+            "PHP",
+            "GCP"
+          ],
+          "is_featured": false,
+          "is_published": true,
+          "sort_order": 13,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 74,
+          "title": "MyHim",
+          "slug": "myhim",
+          "short_description": "Task and mission management app that turns tasks into high-impact missions.",
+          "full_description": "Developed a hybrid mobile and web application for task and mission management, connecting a Flutter mobile app with a PHP web interface through WebView.",
+          "category": "Web & Mobile",
+          "status": "ongoing",
+          "role": "App Developer",
+          "start_date": null,
+          "end_date": null,
+          "github_url": null,
+          "live_demo_url": null,
+          "app_icon_url": null,
+          "featured_image_url": null,
+          "tech_stack": [
+            "Flutter",
+            "PHP",
+            "Bootstrap",
+            "CSS",
+            "WebView"
+          ],
+          "is_featured": false,
+          "is_published": true,
+          "sort_order": 14,
+          "created_at": null,
+          "updated_at": null
         }
       ]
     },
     "/api/projects?featured=1": {
       "data": [
         {
+          "id": 60,
+          "title": "B1T1 Franchisee",
+          "slug": "b1t1-franchisee",
+          "short_description": "Franchise operations app for operational monitoring and product ordering.",
+          "full_description": "Developed and maintained the B1T1 Franchisee mobile application, supporting franchise operations with monitoring, product ordering, and REST API integration using Flutter, PHP, and Google Cloud Platform.",
+          "category": "Mobile App",
+          "status": "ongoing",
+          "role": "App Developer",
+          "start_date": "2025-09-21",
+          "end_date": null,
+          "github_url": null,
+          "live_demo_url": null,
+          "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/j5A94zEAWI2Rqc7fiB0eg720.png",
+          "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/IjXalHcMXDIHBzUJnmQebuEZ.png",
+          "tech_stack": [
+            "Flutter",
+            "Dart",
+            "PHP",
+            "GCP",
+            "RESTful API"
+          ],
+          "is_featured": true,
+          "is_published": true,
+          "sort_order": 0,
+          "created_at": "2026-05-27T03:53:39.000000Z",
+          "updated_at": "2026-05-28T11:18:22.000000Z"
+        },
+        {
           "id": 62,
-          "title": "B1T1 Takeaway Coffee — Customer App",
-          "slug": "b1t1-takeaway-coffee-customer-app",
-          "short_description": "Consumer application for product ordering, membership tracking, and customer engagement.",
-          "full_description": "Contributed to the development and maintenance of a consumer application for product ordering, membership tracking, and customer engagement features.",
+          "title": "B1T1 Rewards",
+          "slug": "b1t1-rewards",
+          "short_description": "Customer app for product ordering, membership, and rewards.",
+          "full_description": "Contributed to the development and maintenance of B1T1 Rewards, a customer application for product ordering, membership tracking, and rewards.",
           "category": "Mobile App",
           "status": "ongoing",
           "role": "App Developer",
@@ -607,8 +690,8 @@
           "id": 64,
           "title": "B1T1 World",
           "slug": "b1t1-world",
-          "short_description": "Internal employee communication and coordination platform with task tracking and franchise collaboration.",
-          "full_description": "Built an internal employee communication and coordination platform with task tracking and franchise collaboration features.",
+          "short_description": "Employee communication and coordination app with task tracking and franchise collaboration.",
+          "full_description": "Built B1T1 World, an internal employee communication and coordination application with task tracking and franchise collaboration features.",
           "category": "Mobile App",
           "status": "ongoing",
           "role": "App Developer",
@@ -631,38 +714,11 @@
           "updated_at": "2026-05-28T11:50:24.000000Z"
         },
         {
-          "id": 66,
-          "title": "JM Pocket",
-          "slug": "jm-pocket",
-          "short_description": "Executive communication and coordination application for managing employee and franchise operations.",
-          "full_description": "Created an executive communication and coordination application for managing employee and franchise operations.",
-          "category": "Mobile App",
-          "status": "ongoing",
-          "role": "App Developer",
-          "start_date": "2026-04-21",
-          "end_date": null,
-          "github_url": null,
-          "live_demo_url": null,
-          "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/ADZM3RMaHZrSPcD1TYOYR93l.png",
-          "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/6z1SkcSWkmffH8HjPG7jYtpq.jpg",
-          "tech_stack": [
-            "Flutter",
-            "Dart",
-            "PHP",
-            "GCP"
-          ],
-          "is_featured": true,
-          "is_published": true,
-          "sort_order": 6,
-          "created_at": "2026-05-27T03:53:40.000000Z",
-          "updated_at": "2026-05-28T12:03:44.000000Z"
-        },
-        {
           "id": 67,
           "title": "Wonder Society",
           "slug": "wonder-society",
-          "short_description": "Membership platform with ordering, schedule booking, CCTV monitoring, and family progress tracking.",
-          "full_description": "Developing a membership platform with ordering, schedule booking, CCTV monitoring, and family progress tracking features, including full backend API development from scratch.",
+          "short_description": "Family membership platform for events, rewards, and progress tracking.",
+          "full_description": "Developing Wonder Society, a family membership platform with ordering, event and schedule booking, rewards, CCTV monitoring, and family progress tracking. Also building its backend APIs with PHP and Laravel.",
           "category": "Web & Mobile",
           "status": "in-progress",
           "role": "Full-stack",
@@ -843,432 +899,41 @@
     "/api/comments?general_only=1": {
       "data": []
     },
-    "/api/projects/b1t1-franchisee": {
-      "data": {
-        "id": 60,
-        "title": "B1T1 Franchisee",
-        "slug": "b1t1-franchisee",
-        "short_description": "Franchisee management application with operational monitoring, product ordering, and backend API integration.",
-        "full_description": "Developed and maintained a franchisee management application with operational monitoring, product ordering, and backend API integration using Flutter, PHP, and GCP. Built for the B1T1 Takeaway Coffee client.",
-        "category": "Mobile App",
-        "status": "ongoing",
-        "role": "App Developer",
-        "start_date": "2025-09-21",
-        "end_date": null,
-        "github_url": null,
-        "live_demo_url": null,
-        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/j5A94zEAWI2Rqc7fiB0eg720.png",
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/IjXalHcMXDIHBzUJnmQebuEZ.png",
-        "tech_stack": [
-          "Flutter",
-          "Dart",
-          "PHP",
-          "GCP",
-          "RESTful API"
-        ],
-        "is_featured": false,
-        "is_published": true,
-        "sort_order": 0,
-        "images": [],
-        "created_at": "2026-05-27T03:53:39.000000Z",
-        "updated_at": "2026-05-28T11:18:22.000000Z"
-      }
-    },
     "/api/comments?project_id=60": {
       "data": []
-    },
-    "/api/projects/b1t1-barista": {
-      "data": {
-        "id": 61,
-        "title": "B1T1 Barista",
-        "slug": "b1t1-barista",
-        "short_description": "Barista operations app with reporting, monitoring, inventory ordering, and real-time backend integration.",
-        "full_description": "Built and maintained a barista operations app featuring reporting, monitoring, inventory ordering, and real-time backend integration. Part of the B1T1 Takeaway Coffee ecosystem.",
-        "category": "Mobile App",
-        "status": "ongoing",
-        "role": "App Developer",
-        "start_date": "2025-10-07",
-        "end_date": null,
-        "github_url": null,
-        "live_demo_url": null,
-        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/ohjJebpXfR6pszYzYUPHt8aM.png",
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/Z59fNiLYkMLf8P9GrBzubSZ1.jpg",
-        "tech_stack": [
-          "Flutter",
-          "Dart",
-          "PHP",
-          "GCP"
-        ],
-        "is_featured": false,
-        "is_published": true,
-        "sort_order": 1,
-        "images": [],
-        "created_at": "2026-05-27T03:53:39.000000Z",
-        "updated_at": "2026-05-28T11:48:37.000000Z"
-      }
     },
     "/api/comments?project_id=61": {
       "data": []
     },
-    "/api/projects/b1t1-takeaway-coffee-customer-app": {
-      "data": {
-        "id": 62,
-        "title": "B1T1 Takeaway Coffee — Customer App",
-        "slug": "b1t1-takeaway-coffee-customer-app",
-        "short_description": "Consumer application for product ordering, membership tracking, and customer engagement.",
-        "full_description": "Contributed to the development and maintenance of a consumer application for product ordering, membership tracking, and customer engagement features.",
-        "category": "Mobile App",
-        "status": "ongoing",
-        "role": "App Developer",
-        "start_date": "2025-11-10",
-        "end_date": null,
-        "github_url": null,
-        "live_demo_url": null,
-        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/9etHluBCprvIeoqpsozY90Ne.png",
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/3avWPF9RmJtPC63CAg7GvEWj.jpg",
-        "tech_stack": [
-          "Flutter",
-          "Dart",
-          "PHP",
-          "GCP"
-        ],
-        "is_featured": true,
-        "is_published": true,
-        "sort_order": 2,
-        "images": [],
-        "created_at": "2026-05-27T03:53:39.000000Z",
-        "updated_at": "2026-05-28T11:48:05.000000Z"
-      }
-    },
     "/api/comments?project_id=62": {
       "data": []
-    },
-    "/api/projects/b1t1-rider": {
-      "data": {
-        "id": 63,
-        "title": "B1T1 Rider",
-        "slug": "b1t1-rider",
-        "short_description": "Delivery service app with order coordination and backend API integration.",
-        "full_description": "Developed delivery service functionalities connected to the customer application, including order coordination and backend API integration.",
-        "category": "Mobile App",
-        "status": "ongoing",
-        "role": "App Developer",
-        "start_date": "2025-11-10",
-        "end_date": null,
-        "github_url": null,
-        "live_demo_url": null,
-        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/gopLZxBcZMmWJkZVkdstpM6e.png",
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/EzUpe1eEK2NrRiynnV8x5ELW.jpg",
-        "tech_stack": [
-          "Flutter",
-          "Dart",
-          "PHP",
-          "GCP"
-        ],
-        "is_featured": false,
-        "is_published": true,
-        "sort_order": 3,
-        "images": [],
-        "created_at": "2026-05-27T03:53:39.000000Z",
-        "updated_at": "2026-05-28T11:49:52.000000Z"
-      }
     },
     "/api/comments?project_id=63": {
       "data": []
     },
-    "/api/projects/b1t1-world": {
-      "data": {
-        "id": 64,
-        "title": "B1T1 World",
-        "slug": "b1t1-world",
-        "short_description": "Internal employee communication and coordination platform with task tracking and franchise collaboration.",
-        "full_description": "Built an internal employee communication and coordination platform with task tracking and franchise collaboration features.",
-        "category": "Mobile App",
-        "status": "ongoing",
-        "role": "App Developer",
-        "start_date": "2026-03-12",
-        "end_date": null,
-        "github_url": null,
-        "live_demo_url": null,
-        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/ljU3dYMATiy1O0C8TtT3CzzU.png",
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/PCLlcgEzrmJ0F5fSO9z3Mu8K.jpg",
-        "tech_stack": [
-          "Flutter",
-          "Dart",
-          "PHP",
-          "GCP"
-        ],
-        "is_featured": true,
-        "is_published": true,
-        "sort_order": 4,
-        "images": [],
-        "created_at": "2026-05-27T03:53:39.000000Z",
-        "updated_at": "2026-05-28T11:50:24.000000Z"
-      }
-    },
     "/api/comments?project_id=64": {
       "data": []
-    },
-    "/api/projects/b1t1-rtd": {
-      "data": {
-        "id": 65,
-        "title": "B1T1 RTD",
-        "slug": "b1t1-rtd",
-        "short_description": "Platform for ready-to-drink product ordering and backend service integration.",
-        "full_description": "Developed a platform for ready-to-drink product ordering and backend service integration.",
-        "category": "Mobile App",
-        "status": "not-launched",
-        "role": "App Developer",
-        "start_date": "2026-03-18",
-        "end_date": null,
-        "github_url": null,
-        "live_demo_url": null,
-        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/epmwBTEHSbJfJJW9YshTwOrr.png",
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/WLLtbL8VIwgNCfK7FcAi3evr.jpg",
-        "tech_stack": [
-          "Flutter",
-          "Dart",
-          "PHP",
-          "GCP"
-        ],
-        "is_featured": false,
-        "is_published": true,
-        "sort_order": 5,
-        "images": [],
-        "created_at": "2026-05-27T03:53:40.000000Z",
-        "updated_at": "2026-05-28T11:50:49.000000Z"
-      }
     },
     "/api/comments?project_id=65": {
       "data": []
     },
-    "/api/projects/jm-pocket": {
-      "data": {
-        "id": 66,
-        "title": "JM Pocket",
-        "slug": "jm-pocket",
-        "short_description": "Executive communication and coordination application for managing employee and franchise operations.",
-        "full_description": "Created an executive communication and coordination application for managing employee and franchise operations.",
-        "category": "Mobile App",
-        "status": "ongoing",
-        "role": "App Developer",
-        "start_date": "2026-04-21",
-        "end_date": null,
-        "github_url": null,
-        "live_demo_url": null,
-        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/ADZM3RMaHZrSPcD1TYOYR93l.png",
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/6z1SkcSWkmffH8HjPG7jYtpq.jpg",
-        "tech_stack": [
-          "Flutter",
-          "Dart",
-          "PHP",
-          "GCP"
-        ],
-        "is_featured": true,
-        "is_published": true,
-        "sort_order": 6,
-        "images": [],
-        "created_at": "2026-05-27T03:53:40.000000Z",
-        "updated_at": "2026-05-28T12:03:44.000000Z"
-      }
-    },
     "/api/comments?project_id=66": {
       "data": []
-    },
-    "/api/projects/wonder-society": {
-      "data": {
-        "id": 67,
-        "title": "Wonder Society",
-        "slug": "wonder-society",
-        "short_description": "Membership platform with ordering, schedule booking, CCTV monitoring, and family progress tracking.",
-        "full_description": "Developing a membership platform with ordering, schedule booking, CCTV monitoring, and family progress tracking features, including full backend API development from scratch.",
-        "category": "Web & Mobile",
-        "status": "in-progress",
-        "role": "Full-stack",
-        "start_date": null,
-        "end_date": null,
-        "github_url": null,
-        "live_demo_url": null,
-        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/Z8LVcuwwE0rlyrqIFw7cPm50.png",
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/QcS1vevpO0UjkUhAmnt1A8CV.jpg",
-        "tech_stack": [
-          "Flutter",
-          "PHP",
-          "Laravel",
-          "RESTful API"
-        ],
-        "is_featured": true,
-        "is_published": true,
-        "sort_order": 7,
-        "images": [],
-        "created_at": "2026-05-27T03:53:40.000000Z",
-        "updated_at": "2026-05-28T11:56:28.000000Z"
-      }
     },
     "/api/comments?project_id=67": {
       "data": []
     },
-    "/api/projects/logbook": {
-      "data": {
-        "id": 68,
-        "title": "Logbook",
-        "slug": "logbook",
-        "short_description": "Digital construction and work-progress logging application.",
-        "full_description": "Built a digital construction and work progress logging application to streamline traditional reporting and monitoring workflows.",
-        "category": "Mobile App",
-        "status": "ongoing",
-        "role": "App Developer",
-        "start_date": "2026-05-19",
-        "end_date": null,
-        "github_url": null,
-        "live_demo_url": null,
-        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/4uwHeQOtPRcsDqqHkmA9wdW3.png",
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/qpim680UpojgcJrGxVpEaNoW.jpg",
-        "tech_stack": [
-          "Flutter",
-          "Dart",
-          "PHP",
-          "GCP"
-        ],
-        "is_featured": false,
-        "is_published": true,
-        "sort_order": 8,
-        "images": [],
-        "created_at": "2026-05-27T03:53:40.000000Z",
-        "updated_at": "2026-05-28T11:51:38.000000Z"
-      }
-    },
     "/api/comments?project_id=68": {
       "data": []
-    },
-    "/api/projects/connect-plus": {
-      "data": {
-        "id": 69,
-        "title": "Connect Plus",
-        "slug": "connect-plus",
-        "short_description": "Partnership management application for communication and collaboration workflows.",
-        "full_description": "Designed and initiated development for a partnership management application focused on communication and collaboration workflows. UI design completed Dec 3, 2025; development started but postponed.",
-        "category": "Mobile App",
-        "status": "paused",
-        "role": "App Developer & UI Designer",
-        "start_date": "2025-12-03",
-        "end_date": null,
-        "github_url": null,
-        "live_demo_url": null,
-        "app_icon_url": null,
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/XaXlM2Yq45R5p2aBsazIHB5L.jpg",
-        "tech_stack": [
-          "Flutter",
-          "Figma"
-        ],
-        "is_featured": false,
-        "is_published": true,
-        "sort_order": 9,
-        "images": [],
-        "created_at": "2026-05-27T03:53:40.000000Z",
-        "updated_at": "2026-05-28T12:06:07.000000Z"
-      }
     },
     "/api/comments?project_id=69": {
       "data": []
     },
-    "/api/projects/firefly-movie-booking-system": {
-      "data": {
-        "id": 70,
-        "title": "FireFly — Movie Booking System",
-        "slug": "firefly-movie-booking-system",
-        "short_description": "Full-stack movie booking platform with scheduling and ticket management.",
-        "full_description": "Developed a full-stack movie booking platform using HTML, CSS, JavaScript, PHP, and MySQL with scheduling and ticket management functionalities.",
-        "category": "Academic",
-        "status": "completed",
-        "role": "Full-stack",
-        "start_date": null,
-        "end_date": null,
-        "github_url": null,
-        "live_demo_url": null,
-        "app_icon_url": null,
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/DNY3cUGE94EUvqPM4wTA6TsK.jpg",
-        "tech_stack": [
-          "PHP",
-          "MySQL",
-          "HTML",
-          "CSS",
-          "JavaScript"
-        ],
-        "is_featured": false,
-        "is_published": true,
-        "sort_order": 10,
-        "images": [],
-        "created_at": "2026-05-27T03:53:41.000000Z",
-        "updated_at": "2026-05-28T12:03:28.000000Z"
-      }
-    },
     "/api/comments?project_id=70": {
       "data": []
     },
-    "/api/projects/grilledec-restaurant-website": {
-      "data": {
-        "id": 71,
-        "title": "GRILLEDEC — Restaurant Website",
-        "slug": "grilledec-restaurant-website",
-        "short_description": "Responsive restaurant website showcasing menus, services, and business information.",
-        "full_description": "Created a responsive restaurant website showcasing menus, services, and business information using HTML, CSS, and JavaScript.",
-        "category": "Academic",
-        "status": "completed",
-        "role": "Frontend Developer",
-        "start_date": null,
-        "end_date": null,
-        "github_url": null,
-        "live_demo_url": null,
-        "app_icon_url": null,
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/jFymHinSSMTIFFGbOBw5qIaL.jpg",
-        "tech_stack": [
-          "HTML",
-          "CSS",
-          "JavaScript"
-        ],
-        "is_featured": false,
-        "is_published": true,
-        "sort_order": 11,
-        "images": [],
-        "created_at": "2026-05-27T03:53:41.000000Z",
-        "updated_at": "2026-05-28T12:06:46.000000Z"
-      }
-    },
     "/api/comments?project_id=71": {
       "data": []
-    },
-    "/api/projects/portfolio-platform": {
-      "data": {
-        "id": 72,
-        "title": "Portfolio Platform",
-        "slug": "portfolio-platform",
-        "short_description": "Full-stack portfolio site with public pages and an admin CMS.",
-        "full_description": "A dynamic portfolio platform with public pages, blogs, comment moderation, contact form, media library, and an admin CMS. Frontend: Next.js + TypeScript + TailwindCSS. Backend: Laravel + Sanctum (SPA cookie auth). Database: Supabase Postgres. Storage: Supabase Storage.",
-        "category": "Web App",
-        "status": "completed",
-        "role": "Full-stack",
-        "start_date": null,
-        "end_date": null,
-        "github_url": "https://github.com/VINCENT-DIGITALS/portfolio-admin",
-        "live_demo_url": null,
-        "app_icon_url": null,
-        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/yjIQv2bDH4bb4s6uc9IcQEiU.jpg",
-        "tech_stack": [
-          "Next.js",
-          "TypeScript",
-          "TailwindCSS",
-          "Laravel",
-          "PostgreSQL",
-          "Supabase"
-        ],
-        "is_featured": false,
-        "is_published": true,
-        "sort_order": 12,
-        "images": [],
-        "created_at": "2026-05-27T03:53:42.000000Z",
-        "updated_at": "2026-05-28T12:03:15.000000Z"
-      }
     },
     "/api/comments?project_id=72": {
       "data": []
@@ -1309,6 +974,458 @@
         "published_at": "2026-05-24T03:53:45.000000Z",
         "created_at": "2026-05-26T06:33:36.000000Z",
         "updated_at": "2026-05-27T03:53:45.000000Z"
+      }
+    },
+    "/api/projects/b1t1-franchisee": {
+      "data": {
+        "id": 60,
+        "title": "B1T1 Franchisee",
+        "slug": "b1t1-franchisee",
+        "short_description": "Franchise operations app for operational monitoring and product ordering.",
+        "full_description": "Developed and maintained the B1T1 Franchisee mobile application, supporting franchise operations with monitoring, product ordering, and REST API integration using Flutter, PHP, and Google Cloud Platform.",
+        "category": "Mobile App",
+        "status": "ongoing",
+        "role": "App Developer",
+        "start_date": "2025-09-21",
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/j5A94zEAWI2Rqc7fiB0eg720.png",
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/IjXalHcMXDIHBzUJnmQebuEZ.png",
+        "tech_stack": [
+          "Flutter",
+          "Dart",
+          "PHP",
+          "GCP",
+          "RESTful API"
+        ],
+        "is_featured": true,
+        "is_published": true,
+        "sort_order": 0,
+        "updated_at": "2026-05-28T11:18:22.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:39.000000Z"
+      }
+    },
+    "/api/projects/b1t1-barista": {
+      "data": {
+        "id": 61,
+        "title": "B1T1 Barista",
+        "slug": "b1t1-barista",
+        "short_description": "Store operations app for reporting, monitoring, and inventory ordering.",
+        "full_description": "Built and maintained the B1T1 Barista mobile application with store reporting, operational monitoring, inventory ordering, and backend integration as part of the B1T1 application ecosystem.",
+        "category": "Mobile App",
+        "status": "ongoing",
+        "role": "App Developer",
+        "start_date": "2025-10-07",
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/ohjJebpXfR6pszYzYUPHt8aM.png",
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/Z59fNiLYkMLf8P9GrBzubSZ1.jpg",
+        "tech_stack": [
+          "Flutter",
+          "Dart",
+          "PHP",
+          "GCP"
+        ],
+        "is_featured": false,
+        "is_published": true,
+        "sort_order": 1,
+        "updated_at": "2026-05-28T11:48:37.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:39.000000Z"
+      }
+    },
+    "/api/projects/b1t1-rewards": {
+      "data": {
+        "id": 62,
+        "title": "B1T1 Rewards",
+        "slug": "b1t1-rewards",
+        "short_description": "Customer app for product ordering, membership, and rewards.",
+        "full_description": "Contributed to the development and maintenance of B1T1 Rewards, a customer application for product ordering, membership tracking, and rewards.",
+        "category": "Mobile App",
+        "status": "ongoing",
+        "role": "App Developer",
+        "start_date": "2025-11-10",
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/9etHluBCprvIeoqpsozY90Ne.png",
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/3avWPF9RmJtPC63CAg7GvEWj.jpg",
+        "tech_stack": [
+          "Flutter",
+          "Dart",
+          "PHP",
+          "GCP"
+        ],
+        "is_featured": true,
+        "is_published": true,
+        "sort_order": 2,
+        "updated_at": "2026-05-28T11:48:05.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:39.000000Z"
+      }
+    },
+    "/api/projects/b1t1-rider": {
+      "data": {
+        "id": 63,
+        "title": "B1T1 Rider",
+        "slug": "b1t1-rider",
+        "short_description": "Delivery service app with order coordination and backend API integration.",
+        "full_description": "Developed delivery service functionalities connected to the customer application, including order coordination and backend API integration.",
+        "category": "Mobile App",
+        "status": "ongoing",
+        "role": "App Developer",
+        "start_date": "2025-11-10",
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/gopLZxBcZMmWJkZVkdstpM6e.png",
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/EzUpe1eEK2NrRiynnV8x5ELW.jpg",
+        "tech_stack": [
+          "Flutter",
+          "Dart",
+          "PHP",
+          "GCP"
+        ],
+        "is_featured": false,
+        "is_published": true,
+        "sort_order": 3,
+        "updated_at": "2026-05-28T11:49:52.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:39.000000Z"
+      }
+    },
+    "/api/projects/b1t1-world": {
+      "data": {
+        "id": 64,
+        "title": "B1T1 World",
+        "slug": "b1t1-world",
+        "short_description": "Employee communication and coordination app with task tracking and franchise collaboration.",
+        "full_description": "Built B1T1 World, an internal employee communication and coordination application with task tracking and franchise collaboration features.",
+        "category": "Mobile App",
+        "status": "ongoing",
+        "role": "App Developer",
+        "start_date": "2026-03-12",
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/ljU3dYMATiy1O0C8TtT3CzzU.png",
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/PCLlcgEzrmJ0F5fSO9z3Mu8K.jpg",
+        "tech_stack": [
+          "Flutter",
+          "Dart",
+          "PHP",
+          "GCP"
+        ],
+        "is_featured": true,
+        "is_published": true,
+        "sort_order": 4,
+        "updated_at": "2026-05-28T11:50:24.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:39.000000Z"
+      }
+    },
+    "/api/projects/b1t1-rtd": {
+      "data": {
+        "id": 65,
+        "title": "B1T1 RTD",
+        "slug": "b1t1-rtd",
+        "short_description": "Platform for ready-to-drink product ordering and backend service integration.",
+        "full_description": "Developed a platform for ready-to-drink product ordering and backend service integration.",
+        "category": "Mobile App",
+        "status": "not-launched",
+        "role": "App Developer",
+        "start_date": "2026-03-18",
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/epmwBTEHSbJfJJW9YshTwOrr.png",
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/WLLtbL8VIwgNCfK7FcAi3evr.jpg",
+        "tech_stack": [
+          "Flutter",
+          "Dart",
+          "PHP",
+          "GCP"
+        ],
+        "is_featured": false,
+        "is_published": true,
+        "sort_order": 5,
+        "updated_at": "2026-05-28T11:50:49.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:40.000000Z"
+      }
+    },
+    "/api/projects/jm-pocket": {
+      "data": {
+        "id": 66,
+        "title": "JM Pocket",
+        "slug": "jm-pocket",
+        "short_description": "Executive communication and coordination application for managing employee and franchise operations.",
+        "full_description": "Created an executive communication and coordination application for managing employee and franchise operations.",
+        "category": "Mobile App",
+        "status": "ongoing",
+        "role": "App Developer",
+        "start_date": "2026-04-21",
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/ADZM3RMaHZrSPcD1TYOYR93l.png",
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/6z1SkcSWkmffH8HjPG7jYtpq.jpg",
+        "tech_stack": [
+          "Flutter",
+          "Dart",
+          "PHP",
+          "GCP"
+        ],
+        "is_featured": false,
+        "is_published": true,
+        "sort_order": 6,
+        "updated_at": "2026-05-28T12:03:44.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:40.000000Z"
+      }
+    },
+    "/api/projects/wonder-society": {
+      "data": {
+        "id": 67,
+        "title": "Wonder Society",
+        "slug": "wonder-society",
+        "short_description": "Family membership platform for events, rewards, and progress tracking.",
+        "full_description": "Developing Wonder Society, a family membership platform with ordering, event and schedule booking, rewards, CCTV monitoring, and family progress tracking. Also building its backend APIs with PHP and Laravel.",
+        "category": "Web & Mobile",
+        "status": "in-progress",
+        "role": "Full-stack",
+        "start_date": null,
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/Z8LVcuwwE0rlyrqIFw7cPm50.png",
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/QcS1vevpO0UjkUhAmnt1A8CV.jpg",
+        "tech_stack": [
+          "Flutter",
+          "PHP",
+          "Laravel",
+          "RESTful API"
+        ],
+        "is_featured": true,
+        "is_published": true,
+        "sort_order": 7,
+        "updated_at": "2026-05-28T11:56:28.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:40.000000Z"
+      }
+    },
+    "/api/projects/logbook": {
+      "data": {
+        "id": 68,
+        "title": "Logbook",
+        "slug": "logbook",
+        "short_description": "Construction progress and work reporting application.",
+        "full_description": "Built a digital construction progress and work logging application to support project reporting and monitoring workflows.",
+        "category": "Mobile App",
+        "status": "ongoing",
+        "role": "App Developer",
+        "start_date": "2026-05-19",
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/icons/4uwHeQOtPRcsDqqHkmA9wdW3.png",
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/qpim680UpojgcJrGxVpEaNoW.jpg",
+        "tech_stack": [
+          "Flutter",
+          "Dart",
+          "PHP",
+          "GCP"
+        ],
+        "is_featured": false,
+        "is_published": true,
+        "sort_order": 8,
+        "updated_at": "2026-05-28T11:51:38.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:40.000000Z"
+      }
+    },
+    "/api/projects/connect-plus": {
+      "data": {
+        "id": 69,
+        "title": "Connect Plus",
+        "slug": "connect-plus",
+        "short_description": "Partnership management application for communication and collaboration workflows.",
+        "full_description": "Designed and initiated development for a partnership management application focused on communication and collaboration workflows. UI design completed Dec 3, 2025; development started but postponed.",
+        "category": "Mobile App",
+        "status": "paused",
+        "role": "App Developer & UI Designer",
+        "start_date": "2025-12-03",
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": null,
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/XaXlM2Yq45R5p2aBsazIHB5L.jpg",
+        "tech_stack": [
+          "Flutter",
+          "Figma"
+        ],
+        "is_featured": false,
+        "is_published": true,
+        "sort_order": 9,
+        "updated_at": "2026-05-28T12:06:07.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:40.000000Z"
+      }
+    },
+    "/api/projects/firefly-movie-booking-system": {
+      "data": {
+        "id": 70,
+        "title": "FireFly — Movie Booking System",
+        "slug": "firefly-movie-booking-system",
+        "short_description": "Full-stack movie booking platform with scheduling and ticket management.",
+        "full_description": "Developed a full-stack movie booking platform using HTML, CSS, JavaScript, PHP, and MySQL with scheduling and ticket management functionalities.",
+        "category": "Academic",
+        "status": "completed",
+        "role": "Full-stack",
+        "start_date": null,
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": null,
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/DNY3cUGE94EUvqPM4wTA6TsK.jpg",
+        "tech_stack": [
+          "PHP",
+          "MySQL",
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "is_featured": false,
+        "is_published": true,
+        "sort_order": 10,
+        "updated_at": "2026-05-28T12:03:28.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:41.000000Z"
+      }
+    },
+    "/api/projects/grilledec-restaurant-website": {
+      "data": {
+        "id": 71,
+        "title": "GRILLEDEC — Restaurant Website",
+        "slug": "grilledec-restaurant-website",
+        "short_description": "Responsive restaurant website showcasing menus, services, and business information.",
+        "full_description": "Created a responsive restaurant website showcasing menus, services, and business information using HTML, CSS, and JavaScript.",
+        "category": "Academic",
+        "status": "completed",
+        "role": "Frontend Developer",
+        "start_date": null,
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": null,
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/jFymHinSSMTIFFGbOBw5qIaL.jpg",
+        "tech_stack": [
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "is_featured": false,
+        "is_published": true,
+        "sort_order": 11,
+        "updated_at": "2026-05-28T12:06:46.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:41.000000Z"
+      }
+    },
+    "/api/projects/portfolio-platform": {
+      "data": {
+        "id": 72,
+        "title": "Portfolio Platform",
+        "slug": "portfolio-platform",
+        "short_description": "Full-stack portfolio site with public pages and an admin CMS.",
+        "full_description": "A dynamic portfolio platform with public pages, blogs, comment moderation, contact form, media library, and an admin CMS. Frontend: Next.js + TypeScript + TailwindCSS. Backend: Laravel + Sanctum (SPA cookie auth). Database: Supabase Postgres. Storage: Supabase Storage.",
+        "category": "Web App",
+        "status": "completed",
+        "role": "Full-stack",
+        "start_date": null,
+        "end_date": null,
+        "github_url": "https://github.com/VINCENT-DIGITALS/portfolio-admin",
+        "live_demo_url": null,
+        "app_icon_url": null,
+        "featured_image_url": "https://ucegexozgusoqcecqxxl.supabase.co/storage/v1/object/public/portfolio/projects/yjIQv2bDH4bb4s6uc9IcQEiU.jpg",
+        "tech_stack": [
+          "Next.js",
+          "TypeScript",
+          "TailwindCSS",
+          "Laravel",
+          "PostgreSQL",
+          "Supabase"
+        ],
+        "is_featured": false,
+        "is_published": true,
+        "sort_order": 12,
+        "updated_at": "2026-05-28T12:03:15.000000Z",
+        "images": [],
+        "created_at": "2026-05-27T03:53:42.000000Z"
+      }
+    },
+    "/api/projects/b1t1-vending": {
+      "data": {
+        "id": 73,
+        "title": "B1T1 Vending",
+        "slug": "b1t1-vending",
+        "short_description": "Mobile application integrating with vending machine hardware.",
+        "full_description": "Contributed to B1T1 Vending, a mobile application involving vending machine hardware integration, using Flutter and backend services.",
+        "category": "Mobile App",
+        "status": "ongoing",
+        "role": "App Developer",
+        "start_date": null,
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": null,
+        "featured_image_url": null,
+        "tech_stack": [
+          "Flutter",
+          "Dart",
+          "PHP",
+          "GCP"
+        ],
+        "is_featured": false,
+        "is_published": true,
+        "sort_order": 13,
+        "updated_at": null,
+        "images": [],
+        "created_at": null
+      }
+    },
+    "/api/projects/myhim": {
+      "data": {
+        "id": 74,
+        "title": "MyHim",
+        "slug": "myhim",
+        "short_description": "Task and mission management app that turns tasks into high-impact missions.",
+        "full_description": "Developed a hybrid mobile and web application for task and mission management, connecting a Flutter mobile app with a PHP web interface through WebView.",
+        "category": "Web & Mobile",
+        "status": "ongoing",
+        "role": "App Developer",
+        "start_date": null,
+        "end_date": null,
+        "github_url": null,
+        "live_demo_url": null,
+        "app_icon_url": null,
+        "featured_image_url": null,
+        "tech_stack": [
+          "Flutter",
+          "PHP",
+          "Bootstrap",
+          "CSS",
+          "WebView"
+        ],
+        "is_featured": false,
+        "is_published": true,
+        "sort_order": 14,
+        "updated_at": null,
+        "images": [],
+        "created_at": null
       }
     }
   }
